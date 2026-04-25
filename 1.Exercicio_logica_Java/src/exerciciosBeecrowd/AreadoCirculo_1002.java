@@ -15,9 +15,6 @@ public class AreadoCirculo_1002 {
 		double  area = (raio*raio)* π;
 		
 		System.out.printf("A=%.4f\n",area);
-		
-		
-		
 		input.close();
 		
 	}

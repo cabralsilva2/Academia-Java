@@ -4,5 +4,5 @@
 /**
  * 
  */
-module exerciciosBeecrowd {
+module academiaJava {
 }
