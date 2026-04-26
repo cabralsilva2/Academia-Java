@@ -17,7 +17,7 @@ public class Consumo_1014 {
 		double consumoMedio = distanciaPercorrida/combustivelGasto;
 		
 		
-		System.out.printf("%.3f\n",consumoMedio,"km/l" );
+		System.out.printf("%.3f km/l%n", consumoMedio);
 		
 		input.close();
 
