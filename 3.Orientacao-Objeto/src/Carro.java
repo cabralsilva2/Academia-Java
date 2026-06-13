@@ -12,6 +12,11 @@ public class Carro {
 	String placa;
 	double preco;	
 	double consumo;
+	double entrada;
+	int mesesParcelamento;
+	
+	
+	
 	
 	
 	// Quais as funcionalidade do carro ou da classe, são os metodos
@@ -21,21 +26,43 @@ public class Carro {
 	public void exibirAnuncio(){ 
 		
 		System.out.println("Anuncio do Carro: ");
-		System.out.println("Cor : "+ marca);
-		System.out.println("Cor : "+ modelo);
-		System.out.println("Cor : "+ preco);
-		System.out.println("Cor : "+ consumo);
-		System.out.println("Cor : "+ ano);
-		System.out.println("Cor : "+ tipoCombustivel);
+		System.out.println("Marca : "+ marca);
+		System.out.println("Modelo : "+ modelo);
+		System.out.println("Preço : "+ preco);
+		System.out.println("Consumo : "+ consumo);
+		System.out.println("Ano : "+ ano);
+		System.out.println("Combustivel : "+ tipoCombustivel);
 		
+	}
+	
+	public double simularFinanciamento(double entrada, int mesesParcelamento) {
 		
-		
-		
+		double valorFinanciado = preco - entrada;
+		 System.out.printf("Parcela: R$ %.2f%n" + valorFinanciado/mesesParcelamento);
 		
 		
 		
 	}
 	
+	public void exibirOrcamento(double entrada, int parcelamento) {
+		
+		
+		
+		System.out.println("===== ORÇAMENTO =====");
+		System.out.println("O Carro: " + modelo); 
+		System.out.println("Preço: "+ preco);
+		System.out.println("Entrada: " + entrada);
+		System.out.println("Meses Parcelamento:" + mesesParcelamento);		
+		
+		
+			
+		
+		
+	}
+	
+	
+	
+
 	
 	
 	
