@@ -20,7 +20,21 @@ public class AplicacaoCarro {
 		c1.preco = 59.000;
 		
 		
-		System.out.println(c1.ano);
+		c2.marca = "BYD";
+		c2.modelo = "E360";
+		c2.ano = 2025;
+		c2.km = 150.00;
+		c2.placa = "YAD-2614";
+		c2.cor = "BLACK";
+		c2.tipoCombustivel = "Eletrico";
+		c2.preco = 250.00;
+		
+		// Método do tipo void, não precisa 
+		
+		c1.exibirAnuncio();
+		System.out.println("========================");
+		c2.exibirAnuncio();
+		
 		
 
 	}
