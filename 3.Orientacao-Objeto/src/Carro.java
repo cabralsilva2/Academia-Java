@@ -3,17 +3,24 @@ public class Carro {
 
  // Quais as caracteristicas de um carro: 
 	
-	String marca;
-	String modelo;
-	double km;
-	String cor;
-	String tipoCombustivel;
-	int ano;
-	String placa;
-	double preco;	
-	double consumo;
-	double entrada;
-	int mesesParcelamento;
+	private String marca;
+	private String modelo;
+	private double km;
+	private String cor;
+	private String tipoCombustivel;
+	private int ano;
+	private String placa;
+	private double preco;	
+	private double consumo;
+	private double entrada;
+	private int mesesParcelamento;
+	
+	
+	//NOVA MARCA PARA O ATRIBUTO
+	
+	void atribuirMarca(String novaMarca) {
+		marca = novaMarca;
+	}
 	
 	
 	

@@ -12,6 +12,8 @@ public class AplicacaoCarro {
 		c1 = new Carro();
 		c2 = new Carro();
 		
+		// cadastro dos carros
+		
 		
 		c1.marca = "Fiat";
 		c1.modelo = "Argo";
@@ -38,7 +40,7 @@ public class AplicacaoCarro {
 		System.out.println("========================");
 		c2.exibirAnuncio();
 		
-		
+		// 
 		
 		double entrada = c1.entrada;
 		int mesesParcelamento = c1.mesesParcelamento;
